@@ -15,4 +15,4 @@ My personal portfolio website: an overview of who I am, my skills, the projects 
 ## Built with
 
 - HTML, CSS and JavaScript (no frameworks)
-- Hosted on GitHub Pages
+- Hosted on GitHub Pages, with project demo videos served from this repo
