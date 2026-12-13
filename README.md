@@ -8,7 +8,7 @@ My personal portfolio website: an overview of who I am, my skills, the projects 
 
 - **About:** a third-year AI student at Durham College, focused on local LLMs, machine learning and computer vision
 - **Skills:** the languages, frameworks and AI tools I work with
-- **Projects:** AskLocal, PulseGuard, SiteWatch, FitRift and VoidFlow, each linked to its repository
+- **Projects:** AskLocal, PulseGuard, SiteWatch, FitRift and VoidFlow, each with a demo video and a link to its repository
 - **Resume:** my current resume as a PDF
 - **Contact:** a form to get in touch
 
